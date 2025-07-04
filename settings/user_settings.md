@@ -41,6 +41,7 @@ The later settings can be used to overwrite the earlier ones if they don't like 
  * **Email Regular Updates** - Opt into email list (Only used for Shariant)
  * **Columns** - Default columns for analysis grids (can be changed per analysis)
  * **Default Sort by Column** - Default value to sort analysis grids (can be changed per analysis)
+ * **Grid Sample Label Template** - Python string template, eg: '%(patient)s (%(sample)s/%(specimen_id)s)||%(patient)s (%(sample)s)||%(sample)s'. Multiple values separated by '||', the first one to succeed will be used. Variables: sample_id, sample (name), patient_id, patient_code, patient (full name), specimen_id, specimen (name).
  * **Tag colors** - Set of colors assigned to tags (modify/create these in 'Tag settings')
  * **Variant Link in Analysis Opens New Tab** - Whether left click by default opens up variant details in new tab. No is to open details in the node editor location. It's always possible to right click and select 'open in new tab'
  * **Tooltips** - Show/hide help popups on mouse hover
@@ -48,5 +49,7 @@ The later settings can be used to overwrite the earlier ones if they don't like 
  * **Import Messages** - Get internal notification (message icon top right) when imports are done (eg VCF finished processing and annotating)
  * **IGV Port** - Port to connect to IGV on your machine, see [IGV Integration](igv_integration.md)
  * **Default Genome Build** - Used for search (jump to result if that is the only one for this build) and populating defaults everywhere
+ * **Allele Origin Focus** - All / Germline / Somatic - Your primary focus when it comes to allele origin
+ * **Allele Origin Exclude Filter** - Would you like to automatically filter classifications based on your selected Allele Origin focus?
  * **TimeZone (for downloads)**  - Time/date used in classification download
  * **Default Lab** - Lab used for creating classifications (you can belong to more than 1 lab)
